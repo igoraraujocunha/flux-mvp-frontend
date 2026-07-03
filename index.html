@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FLUX - Portfólio de Projetos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>FLUX</h1>
+        <p>Gerenciador de Portfólio de Projetos</p>
+    </header>
+
+    <main>
+        <section class="form-section">
+            <h2>Cadastrar Novo Projeto</h2>
+            <form id="form-projeto">
+                <input type="text" id="titulo" placeholder="Título do Projeto" required>
+                <input type="text" id="stack" placeholder="Stack Principal (ex: Python, React)" required>
+                <input type="url" id="repo_url" placeholder="URL do Repositório" required>
+                <button type="submit">Adicionar Projeto</button>
+            </form>
+        </section>
+
+        <section class="lista-section">
+            <h2>Meus Projetos</h2>
+            <div id="container-projetos" class="cards-container"></div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

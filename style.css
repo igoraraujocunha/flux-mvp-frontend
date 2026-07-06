@@ -148,3 +148,33 @@ button:hover {
 .btn-deletar:hover {
     background-color: var(--btn-danger-hover);
 }
+
+.search-container {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.search-container input {
+    flex: 1;
+}
+
+.btn-buscar {
+    background-color: var(--btn-secondary);
+    color: var(--text-light);
+    width: auto;
+}
+
+.btn-buscar:hover {
+    background-color: var(--btn-secondary-hover);
+}
+
+.btn-limpar {
+    background-color: #475569;
+    color: var(--text-light);
+    width: auto;
+}
+
+.btn-limpar:hover {
+    background-color: #334155;
+}

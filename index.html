@@ -25,6 +25,12 @@
 
         <section class="lista-section">
             <h2>Meus Projetos</h2>
+            <div id="search-container" class="search-container">
+                <input type="number" id="input-busca-id" placeholder="Buscar projeto pelo ID..." min="1">
+                <button class="btn-buscar" onclick="pesquisarPorId()">Buscar ID</button>
+                <button class="btn-limpar" onclick="carregarProjetos()">Limpar Filtro</button>
+            </div>
+            
             <div id="container-projetos" class="cards-container"></div>
         </section>
     </main>
